@@ -1,0 +1,292 @@
+ .cta-big{
+    background-color: #4A6CF7;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    color: #ffffff;
+}
+/* ---------- Hero Section ---------- */
+.blue-header {
+  background: linear-gradient(135deg, #004979, #015389);
+  padding: 50px 20px;
+  text-align: center;
+  color: #fff;
+box-shadow: 0 0 20px 0 rgb(100, 100, 100);
+}
+
+.blue-header h1 {
+  font-size: 38px;
+  margin-bottom: 10px;
+}
+
+.blue-header p {
+  font-size: 18px;
+  max-width: 620px;
+  margin: 0 auto;
+  opacity: 0.9;
+}
+
+/* ---------- Pricing Cards ---------- */
+.pricing-section {
+  padding: 80px 20px;
+}
+
+.pricing-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.pricing-card {
+  background: #fff;
+  width: 300px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  text-align: center;
+  transition: 0.3s;
+}
+
+.pricing-card:hover {
+  transform: translateY(-6px);
+}
+
+.pricing-card.highlighted {
+  border: 2px solid #3498db;
+  transform: scale(1.05);
+}
+
+.badge {
+  background: #3498db;
+  color: #fff;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  margin-bottom: 15px;
+  display: inline-block;
+}
+
+.price {
+  font-weight: bold;
+  margin: 15px 0;
+}
+
+.price span {
+  font-size: 25px;
+  opacity: 0.7;
+}
+
+.pricing-card ul {
+  text-align: left;
+  margin-top: 20px;
+  margin-bottom: 25px;
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #eee;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #ddd;
+}
+
+.btn.primary {
+  background: #3498db;
+  color: #fff;
+}
+
+.btn.primary:hover {
+  background: #2980b9;
+}
+
+.btn.big {
+  font-size: 18px;
+  padding: 15px 32px;
+}
+
+/* ---------- FAQ Section ---------- */
+.faq {
+display: flex;
+flex-direction: row;
+justify-content: space-around;
+flex-wrap: wrap;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-weight:900;
+}
+
+.faq-item {
+  margin-bottom: 25px;
+  background-color: #f9f9f9;
+  padding: 20px 30px;
+  border: 2px #0099ff solid;
+  border-radius: 10px;
+}
+
+.faq-item h3 {
+  cursor: pointer;
+text-align: center;
+  font-size: 20px;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+.faq-item p {
+text-align: center;
+  font-size: 15px;
+}
+
+/* ---------- Final CTA ---------- */
+.final-cta {
+  text-align: center;
+  padding: 70px 20px;
+  background: #f7f9fc;
+}
+
+.final-cta h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+/* حالت اولیه */
+.pricing-card,
+.faq-item{
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.7s ease;
+}
+
+/* وقتی وارد صفحه شد */
+.pricing-card.show,
+.faq-item.show{
+    opacity: 1;
+    transform: translateY(0);
+}
+.pricing-card:nth-child(1){
+    transition-delay: 0.1s;
+}
+
+.pricing-card:nth-child(2){
+    transition-delay: 0.3s;
+}
+
+.pricing-card:nth-child(3){
+    transition-delay: 0.5s;
+}
+.faq-item:nth-child(1){ transition-delay: 0.1s; }
+.faq-item:nth-child(2){ transition-delay: 0.2s; }
+.faq-item:nth-child(3){ transition-delay: 0.3s; }
+.faq-item:nth-child(4){ transition-delay: 0.4s; }
+
+
+.btns {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px ;
+  margin: 30px auto 20px auto;
+  background: #e9eef8;
+  border-radius: 50px;
+  width: fit-content;
+  padding: 6px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  position: relative;
+}
+
+.btn-filter {
+  position: relative;
+  border: none;
+  outline: none;
+  padding: 10px 30px;
+  border-radius: 50px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  background: transparent;
+  color: #555;
+  transition: all 0.35s ease;
+  z-index: 2;
+}
+
+.btn-filter:hover {
+  color: #222;
+}
+
+.active-btn {
+  background: linear-gradient(135deg, #4A6CF7, #5E89FF);
+  color: #fff;
+  box-shadow: 0 3px 10px rgba(74,108,247,0.4);
+  transform: scale(1.05);
+}
+
+/* افکت نوسان آرام هنگام انتخاب */
+.active-btn {
+  animation: pulseActive 0.35s ease;
+}
+
+@keyframes pulseActive {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.08); }
+  100% { transform: scale(1.05); }
+}
+
+/* واکنش‌گرایی */
+@media (max-width: 768px) {
+  .btn-filter {
+    padding: 8px 25px;
+    font-size: 15px;
+  }
+
+  .btns {
+    margin-top: 40px;
+  }
+}
+
+.year-mode .price span{
+  color:#3498db;
+  font-weight:900;
+}
+.price-value{
+  display:inline-block;
+  transition: all .35s ease;
+}
+
+.price-animate{
+  transform: translateY(-5px);
+  opacity:0;
+}
+
+.year-mode .price-period{
+  color:#3498db;
+  font-weight:600;
+}
+
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 768px) {
+  .pricing-card {
+    width: 90%;
+  }
+  
+.faq-item {
+  padding: 15px 25px;
+}
+}
+@media (max-width: 480px) {
+.faq-item {
+  padding: 15px 20px;
+}
+}

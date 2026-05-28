@@ -1,0 +1,237 @@
+/* HERO */
+
+.hero{
+text-align:center;
+padding:80px 20px;
+background:linear-gradient(135deg,#2563eb,#1e40af);
+color:white;
+}
+
+.hero h1{
+font-size:42px;
+margin-bottom:10px;
+}
+
+.hero p{
+opacity:0.9;
+}
+
+/* TESTIMONIALS */
+
+.testimonials{
+padding:80px 10%;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.testimonial-card{
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.06);
+transition:0.3s;
+}
+
+.testimonial-card:hover{
+transform:translateY(-8px);
+}
+
+.review{
+color:#555;
+line-height:1.6;
+margin-bottom:25px;
+}
+
+/* USER */
+
+.user{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.user img{
+width:45px;
+height:45px;
+border-radius:50%;
+}
+
+.user h4{
+font-size:16px;
+}
+
+.user span{
+font-size:13px;
+color:#777;
+}
+
+/* CTA */
+
+.cta{
+text-align:center;
+padding:80px 20px;
+background:#111827;
+color:white;
+}
+
+.cta h2{
+margin-bottom:20px;
+}
+
+.cta button{
+padding:14px 30px;
+background:#2563eb;
+border:none;
+border-radius:8px;
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+.contact {
+    padding: 80px;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+h2{
+    text-align: center;
+    margin: 0 0 20px 0;
+}
+
+/* لوگو شرکت‌ها */
+.companies {
+    text-align:center;
+    padding:40px 0 20px;
+}
+.company-logos {
+    display:flex;
+    justify-content:center;
+    gap:32px;
+    margin-top:24px;
+    flex-wrap:wrap;
+}
+.company-logos img {
+    height:38px;
+    opacity:.70;
+    transition:opacity .2s;
+}
+.company-logos img:hover { opacity:1; }
+
+/* Highlight Review */
+.highlight-card {
+    background:#fff;
+    margin:40px auto;
+    padding:40px 32px;
+    border-radius:14px;
+    box-shadow:0 4px 32px rgba(30,64,175,.20);
+    max-width:550px;
+    text-align:left;
+}
+.highlight-card .stars {
+    color:#ffc700;
+    font-size:22px;
+    margin-bottom:12px;
+}
+.highlight-card .user {
+    display:flex;
+    align-items:center;
+    gap:17px;
+    margin-top:16px;
+}
+.highlight-card .user img {
+    width:52px;
+    height:52px;
+    border-radius:50%;
+}
+.highlight-card .user h4 {margin:0;font-size:17px;}
+.highlight-card .user span {color:#666;font-size:13px;}
+
+/* Testimonials Grid */
+.testimonials {
+    padding:60px 8%;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:28px;
+}
+.testimonial-card {
+    background:#fff;
+    padding:28px 22px;
+    border-radius:12px;
+    box-shadow:0 4px 14px rgba(30,64,175,.07);
+    transition:.3s;
+    position:relative;
+    min-height:210px;
+    display:flex; flex-direction:column; justify-content:space-between;
+}
+.testimonial-card:hover {
+    transform: translateY(-6px);
+}
+.testimonial-card .review {
+    color:#444;
+    line-height:1.6;
+}
+.testimonial-card .stars {
+    color:#ffc700;
+    font-size:16px;
+    margin-bottom:9px;
+}
+.testimonial-card .user {
+    display:flex;
+    align-items:center;
+    gap:13px;
+    margin-top:18px;
+}
+.testimonial-card .user img {
+    width:40px; height:40px; border-radius:50%;
+}
+.testimonial-card .user h4 {font-size:15px;}
+.testimonial-card .user span {color:#777;font-size:12px;}
+
+/* فرم ارسال نظر */
+.contact { padding:60px 0; background:#f8fafc; text-align:center; }
+.contact h2 { margin-bottom:20px; }
+.contact form {
+    margin:0 auto;
+    max-width:340px;
+    background:#fff;
+    padding:26px 26px 20px 26px;
+    border-radius:12px;
+    box-shadow:0 2px 14px rgba(30,64,175,.09);
+    display:flex; flex-direction:column; gap:14px;
+}
+.contact input,.contact textarea {
+    padding:11px 9px;
+    border:1px solid #ddd;
+    border-radius:7px;
+    font-size:15px;
+}
+.contact textarea { height:68px; resize:none; }
+.contact .rate {margin:8px 0 14px; color:#ffc700;font-size:18px;}
+.contact .submit {background:#2563eb;color:white;border:none;padding:13px;border-radius:7px;font-size:15px;font-weight:500;}
+.contact .submit:hover{background:#1e40af;}
+
+@media(max-width:700px){
+    .testimonials {padding:30px 3%;gap:16px;}
+    .highlight-card {padding:18px 10px;}
+}
+
+/* بخش‌های قبلی: hero، header، CTA، footer همچنان باقی بماند */
+.info h2{
+    margin-top: 30px;
+    font-size: 30px;
+    font-weight: 700;
+}
+.info p{
+line-height: 40px;
+font-size: 20px;
+padding: 10px 0 20px 0;
+text-align: center;
+font-weight: 500;
+}
